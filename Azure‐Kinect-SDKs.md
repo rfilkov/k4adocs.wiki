@@ -1,4 +1,4 @@
-Installation of Azure-Kinect SDKs
+### Installation of Azure-Kinect SDKs
 
 1. Download the latest version of ‘Azure Kinect Sensor SDK’. The download page is below.
 2. Run the installer. The installation of ‘Azure Kinect Sensor SDK’ is straightforward.

@@ -1,4 +1,4 @@
-### Short Descriptions of the Demo Scenes
+### Short descriptions of the demo scenes
 
 Here are short descriptions of the available demo scenes, along with the major components they utilize and demonstrate.
 

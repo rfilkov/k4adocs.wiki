@@ -1,5 +1,3 @@
-### What to Redistribute
-
 Here is how to reuse the Kinect-related scripts and components in your Unity project:
 
 1. Copy folder ‘KinectScripts’ from the AzureKinectExamples-folder of this package to your project. This folder contains all needed components, scripts, filters and interfaces.
